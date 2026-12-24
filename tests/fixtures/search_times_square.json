@@ -1,0 +1,62 @@
+[
+ {
+  "addressZH": "勿地臣街   1號",
+  "nameZH": "時代廣場",
+  "districtZH": "灣仔區",
+  "x": 836808.0,
+  "y": 815492.0,
+  "nameEN": "TIMES SQUARE",
+  "addressEN": "1 MATHESON STREET  ",
+  "districtEN": "Wan Chai District"
+ },
+ {
+  "addressZH": "屯合街   2號|屯隆街   2號",
+  "nameZH": "時代廣場 (別稱)",
+  "districtZH": "屯門區",
+  "x": 815555.0,
+  "y": 828229.0,
+  "nameEN": "TREND PLAZA (Other Name)",
+  "addressEN": "2 TUEN HOP STREET|2 TUEN LUNG STREET",
+  "districtEN": "Tuen Mun District"
+ },
+ {
+  "addressZH": "時代廣場",
+  "nameZH": "時代廣場一座",
+  "districtZH": "灣仔區",
+  "x": 836855.0,
+  "y": 815483.0,
+  "nameEN": "Times Square Tower One",
+  "addressEN": "TIMES SQUARE",
+  "districtEN": "Wan Chai District"
+ },
+ {
+  "addressZH": "時代廣場",
+  "nameZH": "時代廣場二座",
+  "districtZH": "灣仔區",
+  "x": 836745.0,
+  "y": 815484.0,
+  "nameEN": "Times Square Tower Two",
+  "addressEN": "TIMES SQUARE",
+  "districtEN": "Wan Chai District"
+ },
+ {
+  "addressZH": "屯門時代廣場",
+  "nameZH": "屯門時代廣場北翼",
+  "districtZH": "屯門區",
+  "x": 815554.0,
+  "y": 828223.0,
+  "nameEN": "Trend Plaza North Wing",
+  "addressEN": "TREND PLAZA",
+  "districtEN": "Tuen Mun District"
+ },
+ {
+  "addressZH": "屯門時代廣場",
+  "nameZH": "屯門時代廣場南翼",
+  "districtZH": "屯門區",
+  "x": 815565.0,
+  "y": 828127.0,
+  "nameEN": "Trend Plaza South Wing",
+  "addressEN": "TREND PLAZA",
+  "districtEN": "Tuen Mun District"
+ }
+]

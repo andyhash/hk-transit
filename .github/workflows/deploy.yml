@@ -1,0 +1,53 @@
+name: Build and publish
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '30 21 * * *' # 05:30 in Hong Kong, before the first trains and buses
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      pages: ${{ steps.pages.outcome }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run data # stops here if the data looks wrong, leaving yesterday's page up
+      - run: npm test
+      - run: npm run build
+      - id: pages
+        uses: actions/configure-pages@v6
+        continue-on-error: true # until GitHub Pages is switched on there is nowhere to publish to
+      - if: steps.pages.outcome == 'success'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  publish:
+    needs: build
+    if: needs.build.outputs.pages == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5

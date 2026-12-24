@@ -1,0 +1,39 @@
+{
+ "type": "ETA",
+ "version": "2.0",
+ "generated_timestamp": "2026-12-23T00:39:27+08:00",
+ "data": [
+  {
+   "co": "CTB",
+   "route": "N21",
+   "dir": "I",
+   "seq": 19,
+   "stop": "001437",
+   "dest_tc": "尖沙咀天星碼頭",
+   "dest_en": "Tsim Sha Tsui (Star Ferry)",
+   "eta": "2026-12-23T01:17:37+08:00",
+   "rmk_tc": "",
+   "eta_seq": 1,
+   "dest_sc": "尖沙咀天星码头",
+   "rmk_en": "",
+   "rmk_sc": "",
+   "data_timestamp": "2026-12-23T00:39:13+08:00"
+  },
+  {
+   "co": "CTB",
+   "route": "N21",
+   "dir": "I",
+   "seq": 19,
+   "stop": "001437",
+   "dest_tc": "尖沙咀天星碼頭",
+   "dest_en": "Tsim Sha Tsui (Star Ferry)",
+   "eta": "2026-12-23T01:38:44+08:00",
+   "rmk_tc": "",
+   "eta_seq": 2,
+   "dest_sc": "尖沙咀天星码头",
+   "rmk_en": "",
+   "rmk_sc": "",
+   "data_timestamp": "2026-12-23T00:39:13+08:00"
+  }
+ ]
+}

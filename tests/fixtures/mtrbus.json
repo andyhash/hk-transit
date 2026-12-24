@@ -1,0 +1,3 @@
+{"routeName":"K12","status":"1","routeStatusRemarkTitle":null,"busStop":[
+ {"busStopId":"K12-U010","isSuspended":"0","bus":[{"arrivalTimeInSecond":"108000","departureTimeInSecond":"240","isScheduled":"1"},{"arrivalTimeInSecond":"108000","departureTimeInSecond":"1140","isScheduled":"1"}]},
+ {"busStopId":"K12-U020","isSuspended":"0","bus":[{"arrivalTimeInSecond":"95","departureTimeInSecond":"110","isScheduled":"0"}]}]}

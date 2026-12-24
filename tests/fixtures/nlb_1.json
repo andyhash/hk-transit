@@ -1,0 +1,13 @@
+{
+ "estimatedArrivals": [
+  {
+   "estimatedArrivalTime": "2026-12-23 00:46:52",
+   "routeVariantName": "",
+   "departed": 1,
+   "noGPS": 0,
+   "wheelChair": 1,
+   "generateTime": "2026-12-23 00:39:29"
+  }
+ ],
+ "message": "預計抵站時間會受實際交通狀況影響，請提早到達巴士站候車<br />預定班次根據總站開出時間表計算，實際開出時間可因車務安排調節"
+}

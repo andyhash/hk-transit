@@ -1,0 +1,38 @@
+{
+ "type": "ETA-Route-Stop",
+ "version": "1.0",
+ "generated_timestamp": "2026-12-23T00:39:28.391+08:00",
+ "data": [
+  {
+   "route_seq": 2,
+   "stop_seq": 5,
+   "enabled": true,
+   "eta": [
+    {
+     "eta_seq": 1,
+     "diff": 13,
+     "timestamp": "2026-12-23T00:52:28.780+08:00",
+     "remarks_tc": "未開出",
+     "remarks_sc": "未开出",
+     "remarks_en": "Scheduled"
+    },
+    {
+     "eta_seq": 2,
+     "diff": 28,
+     "timestamp": "2026-12-23T01:07:28.780+08:00",
+     "remarks_tc": "未開出",
+     "remarks_sc": "未开出",
+     "remarks_en": "Scheduled"
+    },
+    {
+     "eta_seq": 3,
+     "diff": 43,
+     "timestamp": "2026-12-23T01:22:28.780+08:00",
+     "remarks_tc": "未開出",
+     "remarks_sc": "未开出",
+     "remarks_en": "Scheduled"
+    }
+   ]
+  }
+ ]
+}

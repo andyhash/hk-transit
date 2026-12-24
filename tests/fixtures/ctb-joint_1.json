@@ -1,0 +1,55 @@
+{
+ "type": "ETA",
+ "version": "2.0",
+ "generated_timestamp": "2026-12-23T00:39:30+08:00",
+ "data": [
+  {
+   "co": "CTB",
+   "route": "N118",
+   "dir": "O",
+   "seq": 16,
+   "stop": "002414",
+   "dest_tc": "長沙灣(深旺道)",
+   "dest_en": "Cheung Sha Wan (Sham Mong Road)",
+   "eta": "2026-12-23T00:49:38+08:00",
+   "rmk_tc": "",
+   "eta_seq": 1,
+   "dest_sc": "长沙湾(深旺道)",
+   "rmk_en": "",
+   "rmk_sc": "",
+   "data_timestamp": "2026-12-23T00:39:13+08:00"
+  },
+  {
+   "co": "CTB",
+   "route": "N118",
+   "dir": "O",
+   "seq": 16,
+   "stop": "002414",
+   "dest_tc": "長沙灣(深旺道)",
+   "dest_en": "Cheung Sha Wan (Sham Mong Road)",
+   "eta": "2026-12-23T01:14:55+08:00",
+   "rmk_tc": "",
+   "eta_seq": 2,
+   "dest_sc": "长沙湾(深旺道)",
+   "rmk_en": "",
+   "rmk_sc": "",
+   "data_timestamp": "2026-12-23T00:39:13+08:00"
+  },
+  {
+   "co": "CTB",
+   "route": "N118",
+   "dir": "O",
+   "seq": 16,
+   "stop": "002414",
+   "dest_tc": "長沙灣(深旺道)",
+   "dest_en": "Cheung Sha Wan (Sham Mong Road)",
+   "eta": "",
+   "rmk_tc": "九巴時段",
+   "eta_seq": 3,
+   "dest_sc": "长沙湾(深旺道)",
+   "rmk_en": "KMB Cycle",
+   "rmk_sc": "九巴时段",
+   "data_timestamp": "2026-12-23T00:39:13+08:00"
+  }
+ ]
+}

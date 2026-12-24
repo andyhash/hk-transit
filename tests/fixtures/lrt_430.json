@@ -1,0 +1,91 @@
+{
+  "platform_list": [
+    {
+      "platform_id": 1,
+      "route_list": [
+        {
+          "train_length": 2,
+          "arrival_departure": "D",
+          "dest_en": "TSW Circular",
+          "dest_ch": "天水圍循環綫",
+          "additionalInfo1": "",
+          "routeRemarkEng2": "",
+          "routeRemarkChi2": "",
+          "time_en": "11 mins",
+          "time_ch": "11 分鐘",
+          "special": 0,
+          "route_no": "705",
+          "stop": 0
+        }
+      ]
+    },
+    {
+      "platform_id": 2,
+      "route_list": [
+        {
+          "train_length": 1,
+          "arrival_departure": "A",
+          "dest_en": "Tin Yat",
+          "dest_ch": "天逸",
+          "additionalInfo1": "",
+          "routeRemarkEng2": "",
+          "routeRemarkChi2": "",
+          "time_en": "14 mins",
+          "time_ch": "14 分鐘",
+          "special": 0,
+          "route_no": "751",
+          "stop": 0
+        }
+      ]
+    },
+    {
+      "platform_id": 3,
+      "route_list": [
+        {
+          "train_length": 2,
+          "arrival_departure": "D",
+          "dest_en": "TSW Circular",
+          "dest_ch": "天水圍循環綫",
+          "additionalInfo1": "",
+          "routeRemarkEng2": "",
+          "routeRemarkChi2": "",
+          "time_en": "4 mins",
+          "time_ch": "4 分鐘",
+          "special": 0,
+          "route_no": "706",
+          "stop": 0
+        },
+        {
+          "train_length": 2,
+          "arrival_departure": "D",
+          "dest_en": "TSW Circular",
+          "dest_ch": "天水圍循環綫",
+          "additionalInfo1": "",
+          "routeRemarkEng2": "",
+          "routeRemarkChi2": "",
+          "time_en": "13 mins",
+          "time_ch": "13 分鐘",
+          "special": 0,
+          "route_no": "706",
+          "stop": 0
+        },
+        {
+          "train_length": 1,
+          "arrival_departure": "A",
+          "dest_en": "Yau Oi",
+          "dest_ch": "友愛",
+          "additionalInfo1": "",
+          "routeRemarkEng2": "",
+          "routeRemarkChi2": "",
+          "time_en": "16 mins",
+          "time_ch": "16 分鐘",
+          "special": 0,
+          "route_no": "751",
+          "stop": 0
+        }
+      ]
+    }
+  ],
+  "status": 1,
+  "system_time": "2026-12-23 00:39:56"
+}

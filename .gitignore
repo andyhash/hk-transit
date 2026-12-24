@@ -1,0 +1,7 @@
+node_modules
+dist
+.cache
+__pycache__
+public/data/network.json
+e2e/shots
+.superpowers
