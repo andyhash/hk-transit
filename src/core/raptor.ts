@@ -17,7 +17,7 @@ const MAX_CANDIDATES = 24;
 const FIRSTS_TO_EXTEND = 4;
 const MORE_WAYS_ON = 2;
 /** An extra vehicle has to save at least this much to be worth suggesting. */
-const WORTH_CHANGING = 180;
+export const WORTH_CHANGING = 180;
 /** Nothing covers ground faster than this (m/s, straight line), so stops too far to make it can be skipped. */
 const TOP_SPEED = 25;
 

@@ -133,6 +133,13 @@ test('hides a journey that adds a change without arriving earlier', () => {
   expect(keys(rank([option('b', 5, 30), option('a>b', 1, 26)], now))).toEqual(['a>b', 'b']);
 });
 
+test('hides a journey that adds a vehicle to save less than three minutes', () => {
+  // The first bus only takes someone to another stop of the second.
+  expect(keys(rank([option('N216>N182', 6, 60), option('N182', 16, 61)], now))).toEqual(['N182']);
+  expect(keys(rank([option('N216>N182', 6, 60), option('N182', 16, 63)], now))).toEqual(['N216>N182', 'N182']);
+  expect(keys(rank([option('N216>N182', 6, 60), option('N281', 22, 61)], now)), 'another vehicle altogether').toEqual(['N216>N182', 'N281']);
+});
+
 test('walking never takes the quickest-boarding label', () => {
   const walk = option('walk', 0, 10, { legs: [] });
   expect(rank([walk, option('a', 3, 12)], now).find((o) => o.fastestBoard)?.key).toBe('a');

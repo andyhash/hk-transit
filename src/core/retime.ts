@@ -1,6 +1,6 @@
 import type { Arrival } from '../eta/parsers.ts';
 import type { EtaResult } from '../eta/client.ts';
-import { BOARD_SLACK, EXIT_SLACK } from './raptor.ts';
+import { BOARD_SLACK, EXIT_SLACK, WORTH_CHANGING } from './raptor.ts';
 import { hkDayStart, type Timetable } from './timetable.ts';
 import type { Candidate, Leg, Network, Op } from './types.ts';
 
@@ -137,8 +137,8 @@ export function rank(options: Option[], now: number): Option[] {
     if (o.arriveAt > best.arriveAt + TOO_LATE) continue;
     if (kept.some((k) => k.key === o.key)) continue;
     const routes = o.key.split('>');
-    // The same journey with a pointless extra vehicle.
-    const simpler = sorted.some((s) => s.legs.length > 0 && s.legs.length < o.legs.length && s.confirmed >= o.confirmed && s.arriveAt <= o.arriveAt && usesOnly(s.key.split('>'), routes));
+    // The same journey with an extra vehicle that saves next to nothing, now that live times are in.
+    const simpler = sorted.some((s) => s.legs.length > 0 && s.legs.length < o.legs.length && s.confirmed >= o.confirmed && s.arriveAt < o.arriveAt + WORTH_CHANGING && usesOnly(s.key.split('>'), routes));
     if (!simpler) kept.push(o);
   }
 
